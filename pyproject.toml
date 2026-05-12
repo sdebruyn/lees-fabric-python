@@ -1,0 +1,15 @@
+[project]
+name = "lees-fabric-python"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "azure-identity",
+    "duckdb",
+    "pandas",
+    "polars",
+    "pyarrow",
+    "pyiceberg[adlfs]",
+]
+
+[dependency-groups]
+dev = ["pytest"]
